@@ -12,4 +12,3 @@ build/
 # Claude Code — transient/personal files and generated conversation logs
 .claude/scheduled_tasks.lock
 .claude/settings.local.json
-story_claude/
