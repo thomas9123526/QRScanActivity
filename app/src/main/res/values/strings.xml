@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">QR Scanner</string>
+
+    <!-- MainActivity (demo launcher) -->
+    <string name="main_title">QR Scanner</string>
+    <string name="main_subtitle">A reusable custom-camera QR scanner activity, built on CameraX and an offline copy of the ZXing library.</string>
+    <string name="scan_button">Scan QR code</string>
+    <string name="status_idle">No QR code scanned yet.</string>
+    <string name="result_heading">Scanned (%1$s)</string>
+    <string name="result_cancelled">Scan cancelled.</string>
+
+    <!-- QRScanActivity (the custom camera) -->
+    <string name="scan_prompt">Point the camera at a QR code</string>
+    <string name="close">Close</string>
+    <string name="torch">Toggle flashlight</string>
+    <string name="error_camera_permission">Camera permission is required to scan QR codes.</string>
+    <string name="error_camera_start">Unable to start the camera.</string>
+    <string name="error_camera_bind">Unable to open the camera.</string>
+</resources>
